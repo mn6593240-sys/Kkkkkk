@@ -1,0 +1,7 @@
+-- this script created at https://lambloxfruitscript.vercel.app/
+getgenv().ScriptTitle = "ANH EM THIÊN  CHÚA"
+getgenv().ScriptSubTitle = "By DEV_MINH 2005"
+getgenv().ScriptImage = "https://i.ibb.co/5gJ4txWn/Screenshot-20260518-142645-Gallery.jpg"
+getgenv().ScriptAuthorName = "DEV_MINH 2005"
+getgenv().ScriptAuthorSubTitle = "Author Info"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hoannhatz/Script/refs/heads/main/EZScript.lua"))()
